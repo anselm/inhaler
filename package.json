@@ -5,7 +5,14 @@
   "type": "module",
   "description": "A general reader of public news and media, as a service: it collects what is published about the places it follows and does the simple analysis on it.",
   "license": "MIT",
-  "bin": { "inhale": "bin/inhale.mjs" },
-  "engines": { "node": ">=22.5" },
-  "dependencies": { "fast-xml-parser": "^4.5.0" }
+  "bin": {
+    "inhale": "bin/inhale.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@extractus/article-extractor": "^9.0.1",
+    "fast-xml-parser": "^4.5.0"
+  }
 }

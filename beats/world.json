@@ -1,7 +1,7 @@
 {
   "id": "world",
   "name": "World news",
-  "about": "General news of the world, science and public institutions, from broadcasters, newspapers and agencies that publish feeds: the list the ontology project (ontology.monster) reads. Collected as it comes; nothing here is read by a model or placed on a map.",
+  "about": "General news of the world, science and public institutions, from broadcasters, newspapers and agencies that publish feeds: the list the ontology project (ontology.monster) reads. Collected as it comes, each article followed to its page for its words; nothing here is read by a model. The ontology project takes its reading from this beat.",
   "sources": [
     {
       "kind": "feed",
@@ -9,7 +9,8 @@
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -17,7 +18,8 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -25,7 +27,8 @@
       "url": "https://feeds.npr.org/1001/rss.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "news"
+      "category": "news",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -33,7 +36,8 @@
       "url": "https://rss.dw.com/rdf/rss-en-top",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -41,7 +45,8 @@
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -49,7 +54,8 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -57,7 +63,8 @@
       "url": "https://www.theguardian.com/world/rss",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -65,7 +72,8 @@
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "world"
+      "category": "world",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -73,7 +81,8 @@
       "url": "https://www.gov.uk/search/news-and-communications.atom",
       "every_s": 3600,
       "digest": false,
-      "category": "government"
+      "category": "government",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -81,7 +90,8 @@
       "url": "https://www.nature.com/nature.rss",
       "every_s": 3600,
       "digest": false,
-      "category": "science"
+      "category": "science",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -89,7 +99,8 @@
       "url": "https://www.science.org/rss/news_current.xml",
       "every_s": 3600,
       "digest": false,
-      "category": "science"
+      "category": "science",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -97,7 +108,8 @@
       "url": "https://www.quantamagazine.org/feed/",
       "every_s": 3600,
       "digest": false,
-      "category": "science"
+      "category": "science",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -105,7 +117,8 @@
       "url": "https://gcaptain.com/feed/",
       "every_s": 3600,
       "digest": false,
-      "category": "marine"
+      "category": "marine",
+      "follow": true
     },
     {
       "kind": "feed",
@@ -113,7 +126,17 @@
       "url": "https://warontherocks.com/feed/",
       "every_s": 3600,
       "digest": false,
-      "category": "geopolitics"
+      "category": "geopolitics",
+      "follow": true
+    },
+    {
+      "kind": "feed",
+      "name": "ReliefWeb updates",
+      "url": "https://reliefweb.int/updates/rss.xml",
+      "every_s": 3600,
+      "digest": false,
+      "category": "world",
+      "follow": true
     }
   ]
 }

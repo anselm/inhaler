@@ -80,8 +80,9 @@ key. With nothing set it uses `ollama:gpt-oss:20b`. A paid tier stops for the da
   nothing, and a failing source asked again later and later, up to a day.
 - **What a fact is.** "This source said this." Nothing here checks that it is true. The
   words a fact quotes must be found in the source's text or they are dropped.
-- **Other people's writing.** The full text is kept only to be read by the passes. What
-  the read API gives out is the link, a short excerpt and the inhaler's own sentence.
+- **Other people's writing.** The full text is kept only to be read: by the passes here,
+  and by the house's other programs that do their own analysis, which ask with a key. What
+  the read API gives anyone else is the link, a short excerpt and the inhaler's own sentence.
 - **People.** The digest names organisations and holders of public office, and is told
   not to name private individuals.
 - **Places.** A fact is put at a point only when its source named a place the gazetteer
