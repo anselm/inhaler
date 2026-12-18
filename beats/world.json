@@ -128,15 +128,6 @@
       "digest": false,
       "category": "geopolitics",
       "follow": true
-    },
-    {
-      "kind": "feed",
-      "name": "ReliefWeb updates",
-      "url": "https://reliefweb.int/updates/rss.xml",
-      "every_s": 3600,
-      "digest": false,
-      "category": "world",
-      "follow": true
     }
   ]
 }
