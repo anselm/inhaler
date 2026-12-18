@@ -12,7 +12,7 @@ Open work, one line each; the thinking is in `devlog/`.
 
 ## A person's reading (`devlog/20261218-a-reading-list-as-a-beat.md`)
 - [x] Anselm's X account as the `worldsim` beat through X's own API, 3,227 posts; links followed; a subject lens with fixed topics; search on the read API (18 December, canada1 only).
-- [ ] Write down the backlog run's totals (pages by state, share judged of use) and what X charged for a post.
+- [ ] Write down the backlog run's totals (pages by state, share judged of use). What X charged is known: about $0.0027 a post (18 December).
 - [ ] Deploy: `INHALE_X_BEARER` on the VM; decide who reads the backlog (canada1 as helper) so the places are not starved. On Anselm's say.
 - [ ] A page helper: canada1 claims the VM's blocked pages, reads them with its browser, sends the words back.
 - [ ] X's account archive (`tweets.js`) as an import, for the 18,000 posts older than the API serves; likes and bookmarks.

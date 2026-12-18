@@ -35,7 +35,9 @@ key and i did put 100 dollars in it", then the key itself ("just use it").
   git) `GET /2/users/812567/tweets` gave 3,227 posts in 33 requests and 72 seconds: 3,110
   reposts, 1,105 with links to 1,324 pages outside X. Long posts come whole (`note_tweet`).
   Anselm read "3 dollars so far" on the developer console part-way; the `/2/usage/tweets`
-  endpoint still said 0, so the price per post is not written down yet.
+  endpoint still said 0. Afterwards he read 91 dollars left of 100: nine dollars for about
+  3,330 posts read (the walk and one test page of 100), a little over a quarter of a cent a
+  post. At his twenty or so reposts a day the beat costs about five cents a day.
 - **Following the links.** On the first 34 pages: a plain polite request read 19; 12 were
   refused or answered with a challenge (Nature, AP, link shorteners, YouTube); 2 were PDFs.
   The same 12 through headless Chromium on canada1 (`chromium --headless --dump-dom`): 6 more
