@@ -31,6 +31,7 @@ twice, and a new kind of chore is a new mark and a new sweep.
 | pass | sweeps | does | uses |
 |---|---|---|---|
 | fetch | sources that are due | asks each and keeps what it lists, as it came | no model |
+| follow | pages that items link to, for sources marked `"follow": true` | reads each page once and keeps its words; a refused page is marked so and the item is read without it | no model; a browser where the machine has one |
 | digest | news items not yet read | does it concern the place, one sentence, the facts it states | a language model |
 | locate | facts, then items, not yet placed | puts each on the map from the place names in it; an item keeps every place it names | its own name server, no model |
 | issues | a place's recent facts, daily | names what the place is dealing with | a language model |

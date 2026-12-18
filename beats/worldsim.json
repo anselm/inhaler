@@ -1,0 +1,18 @@
+{
+  "id": "worldsim",
+  "name": "World simulation references",
+  "lens": "reference",
+  "about": "The subject is the living world and the means of mapping and modelling it: ecosystems, biodiversity, oceans, rivers, forests, soils, farming, climate and hazards; the human systems that press on them (land use, cities, energy, economics, governance); and the craft of representing all of it (GIS, cartography, remote sensing, geospatial data, simulation, agent-based and earth-system models, digital twins). Machine learning and 3D graphics count only where they serve mapping, simulation or modelling the world. The items are what Anselm Hook reposted and shared in public, collected as fuel for world simulation models.",
+  "topics": ["ecosystems", "biodiversity", "oceans", "freshwater", "forests", "soil and land use", "agriculture and food", "climate", "hazards", "pollution", "conservation", "energy", "cities", "economics", "governance", "gis", "mapping", "remote sensing", "geospatial data", "simulation", "agent models", "earth system models", "digital twins", "machine learning", "3d graphics", "tools and code"],
+  "sources": [
+    {
+      "kind": "x",
+      "name": "X: what Anselm posts and reposts",
+      "url": "anselm",
+      "user_id": "812567",
+      "every_s": 21600,
+      "back": 4,
+      "follow": true
+    }
+  ]
+}

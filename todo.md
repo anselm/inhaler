@@ -10,6 +10,17 @@ Open work, one line each; the thinking is in `devlog/`.
 - [ ] Follow a headline to its article: Google News gives only a title, so its facts are thin.
 - [ ] A probe that turns a name or address into a source definition, and a `candidate` state for sources a person suggested (matchmaker has both).
 
+## A person's reading (`devlog/20261218-a-reading-list-as-a-beat.md`)
+- [x] Anselm's X account as the `worldsim` beat through X's own API, 3,227 posts; links followed; a subject lens with fixed topics; search on the read API (18 December, canada1 only).
+- [ ] Write down the backlog run's totals (pages by state, share judged of use) and what X charged for a post.
+- [ ] Deploy: `INHALE_X_BEARER` on the VM; decide who reads the backlog (canada1 as helper) so the places are not starved. On Anselm's say.
+- [ ] A page helper: canada1 claims the VM's blocked pages, reads them with its browser, sends the words back.
+- [ ] X's account archive (`tweets.js`) as an import, for the 18,000 posts older than the API serves; likes and bookmarks.
+- [ ] LinkedIn's own export (`Shares.csv`, `Reactions.csv`, `Comments.csv`) as an import into the same beat. Waits for the files.
+- [ ] PDFs (papers) and video transcripts are skipped by the follow pass.
+- [ ] The lens against a stronger model on a hand-read sample; topics from the local model are loose.
+- [ ] The four X accounts in the Sausalito beat fail on FixTweet for days at a time; move them to the `x` kind once the price per post is known.
+
 ## Places and subjects (Anselm's questions, 23 November; `devlog/20261123-places-subjects-and-the-world.md`)
 - [x] Its own name server on GeoNames, loaded a country at a time by the loop, used as it arrives (23 November).
 - [x] Every place an item names is kept (`item_places`), not one point (23 November).
@@ -45,7 +56,7 @@ Not yet. Anselm, 22 November: "lets not change matchmaker or other projects yet 
 - [x] Cortes and Salt Spring are beats, with the island projects' source kinds (23 November). The island sites still fetch for themselves.
 - [ ] Per item for the island sites: an importance and a category for news, as their pages use; a read of how many items their pages need that are not here.
 - [ ] Radio: the stations are named, nothing is read. A transcript of a local news broadcast would be a source.
-- [ ] The ontology project fetches each article's page; here an item is what the feed gave. A full-text pass (mark, sweep) before the digest.
+- [ ] The ontology project fetches each article's page; here an item is what the feed gave. The follow pass (18 December) does this for sources marked `"follow": true`; no feed is marked yet.
 - [ ] Import what each already holds before its fetcher is switched off. Decide `saltspring-ontology`.
 - [ ] The world's dated future events (esimv1's `future-known.toml`) as a beat, once each row has a source.
 
