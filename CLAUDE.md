@@ -52,8 +52,11 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   fetches, digests and locates every fifteen minutes and reads the issues again once a day.
   To read on canada1 against a copy: fetch `inhaler/inhale-latest.db.gz` from the bucket, or run a beat locally.
 - Nightly backup to Cloudflare R2, bucket `esimv1`, prefix `inhaler/` (the credential is esimv1's, `~/.config/cf/r2`).
-- The other aggregators (matchmaker, ontology-scraper, cortes, saltspring) are not to be changed yet (Anselm, 2026-11-22:
-  "lets not change matchmaker or other projects yet - the inhaler will have to prove itself first").
+- The other aggregators: ontology.monster (`anselm/ontology-scraper`) takes its intake from the `world` beat since 2026-12-18, on Anselm's word, with a key
+  (`ontology` in the VM's `INHALE_KEYS`; `devlog/20261218-ontology-reads-from-here.md`); do not drop or rename the `world` beat's feeds without changing it too.
+  Matchmaker stays separate ("it scans for resumes"). Cortes, saltspring and saltspring-ontology are not to be changed until he says
+  (2026-11-22: "the inhaler will have to prove itself first").
+- On the VM `INHALE_SKIP_BEATS=worldsim`: that beat runs on canada1 only until the X key and the backlog's reader are decided. Article text goes out only to a keyed request.
 - Helpers (2026-11-22, Anselm: "inhaler collects raw content, marked as dirty, anybody such as canada1 can go and grab some,
   do analysis, and push analysis back"): `POST /work/claim` and `/work/done` need `Authorization: Bearer <secret>` from the
   VM's `INHALE_KEYS` (name:secret pairs). The VM leaves a new item for helpers for `INHALE_HOLD_S` (1800 s) and then reads

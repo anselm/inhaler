@@ -48,10 +48,11 @@ Open work, one line each; the thinking is in `devlog/`.
 - [ ] Noted, not urgent (Anselm, 22 November): the backup shares esimv1's bucket and credential, which is fine; the ntfy topic is guessable, to be fixed if abused; **the read API is open to anyone, which may be a risk** (it gives links, excerpts and its own sentences; a key or a list of allowed origins would close it).
 
 ## Taking over the other aggregators (`devlog/20261122-one-inhaler.md`)
-Not yet. Anselm, 22 November: "lets not change matchmaker or other projects yet - the inhaler will have to prove itself first". The first item below is this project's own and can go ahead.
+Anselm, 22 November: "lets not change matchmaker or other projects yet - the inhaler will have to prove itself first". Lifted for ontology.monster on 18 December; the island projects still wait for his word.
 - [ ] A lens per client: the digest as a named, pluggable reading with its own table.
-- [ ] Matchmaker's source kinds, probe and 161 sources come here; then matchmaker reads from here.
-- [x] The ontology project's active feeds are the `world` beat, collected and read by no model (23 November). It still fetches for itself.
+- [x] Matchmaker stays separate (Anselm, 18 December: "it scans for resumes - substantially different").
+- [x] The ontology project's active feeds are the `world` beat (23 November), and since 18 December it takes its intake from here (`devlog/20261218-ontology-reads-from-here.md`).
+- [ ] Pages are kept for ever; a retention rule. The ontology project's adaptive schedule is an hourly one here.
 - [ ] ReliefWeb answers 406 to this reader and is left out; BBC and the New York Times are left out as the ontology project left them, for their terms; its three paused feeds are left out.
 - [x] Cortes and Salt Spring are beats, with the island projects' source kinds (23 November). The island sites still fetch for themselves.
 - [ ] Per item for the island sites: an importance and a category for news, as their pages use; a read of how many items their pages need that are not here.
