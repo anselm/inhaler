@@ -65,3 +65,10 @@ written: the feeds were next due at 08:44 UTC. See the note at the foot.
   for beats nobody reads back further than a month.
 - The loop follows at most forty pages a beat each round; a feed's burst waits a round.
 - An hourly schedule replaces the ontology project's adaptive one for these feeds.
+
+## Afterwards, 08:53 UTC
+
+The first rows with article text arrived. The inhaler fetched 9 new Al Jazeera items at
+08:42 and followed them (8 read, 1 thin: a video page). At 08:52 the ontology worker took
+9 new rows, 7 with the article text from here and 2 to fetch itself, and analysed the
+first of them from that text a minute later ("World Arabic Language Day", 14 entities).
