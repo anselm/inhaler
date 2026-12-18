@@ -23,6 +23,13 @@ analysis; none of those projects is to be changed until this one has proved itse
   `lib/server.mjs` the read API; `beats/*.json` the beats.
 - Data: `data/inhale.db` (SQLite, not in git).
 
+## The room (2026-12-18)
+
+This project's own room is the tmux session `inhaler` on canada1, in this folder, opened by
+the manager on Anselm's ask (`devlog/20261218-a-room-of-its-own-and-two-more-networks.md`).
+Before that it was built from inside the esimv1 room. Push is not a deploy here
+(`deploy/deploy.sh` by hand, on Anselm's say), so push `main` after committing.
+
 ## Project-specific facts
 
 - Models. On the VM the passes read through OpenRouter with `anthropic/claude-haiku-5.5` (Anselm, 2026-11-22: "we will be

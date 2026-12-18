@@ -5,4 +5,4 @@ code = "local"
 deploy = "exe:inhaler"
 status = "active"        # active | parked (struck through on the dashboard) | archived (hidden)
 autodeploy = false
-notes = ""
+notes = "room: tmux inhaler on canada1 since 2026-12-18; next: read X beyond timelines and LinkedIn (Anselm, 2026-12-17)"
