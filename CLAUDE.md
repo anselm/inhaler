@@ -52,8 +52,10 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   fetches, digests and locates every fifteen minutes and reads the issues again once a day.
   To read on canada1 against a copy: fetch `inhaler/inhale-latest.db.gz` from the bucket, or run a beat locally.
 - Nightly backup to Cloudflare R2, bucket `esimv1`, prefix `inhaler/` (the credential is esimv1's, `~/.config/cf/r2`).
-- The other aggregators: ontology.monster (`anselm/ontology-scraper`) takes its intake from the `world` beat since 2026-12-18, on Anselm's word, with a key
-  (`ontology` in the VM's `INHALE_KEYS`; `devlog/20261218-ontology-reads-from-here.md`); do not drop or rename the `world` beat's feeds without changing it too.
+- To be made obsolete (Anselm, 2026-12-19: "Conceptually deprecate the inhaler - but don't stop the service for now"): ontology.monster (`anselm/ontology-scraper`)
+  takes on the collecting and is where questions are asked; this service keeps running for the Sausalito page and gets no new work
+  (`devlog/20261219-the-collecting-moves-to-the-ontology-project.md`). ontology.monster read the `world` beat for one day (18 December) and no longer does;
+  the `worldsim` beat's posts and pages were copied into it (`inhale export worldsim whole`). Nothing reads `world` now.
   Matchmaker stays separate ("it scans for resumes"). Cortes, saltspring and saltspring-ontology are not to be changed until he says
   (2026-11-22: "the inhaler will have to prove itself first").
 - On the VM `INHALE_SKIP_BEATS=worldsim`: that beat runs on canada1 only until the X key and the backlog's reader are decided. Article text goes out only to a keyed request.

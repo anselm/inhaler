@@ -2,6 +2,8 @@
 
 Open work, one line each; the thinking is in `devlog/`.
 
+**19 December 2026: this service is to be made obsolete; the ontology project takes on the collecting and the questions (`devlog/20261219-the-collecting-moves-to-the-ontology-project.md`). Nothing below is to be started here without Anselm's word; what still matters moves there.**
+
 ## Sources
 - [ ] tidelinemarin.com (Anselm, 23 November: it "has alerts on road closures"): see what it publishes and whether it can be read as a source for Sausalito; it may be the county's tide dashboard the news spoke of.
 - [ ] City pages with no feed: sausalito.gov news, council agendas and staff reports (a `page` kind: fetch, find the dated entries, follow them).

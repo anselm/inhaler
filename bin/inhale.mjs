@@ -6,7 +6,7 @@
 // inhale where <name>                                                           ask the name server
 // inhale backup                                                                the database to object storage (INHALE_STORE)
 // inhale status <beat>                                                          counts and each source's health
-// inhale export <beat> items|facts|issues                                       JSON lines on standard output
+// inhale export <beat> items|facts|issues|whole                                 JSON lines on standard output (whole: each item with its pages' text)
 // inhale serve [--port 5191]                                                    the read API
 // inhale beats                                                                  the beats this copy knows
 import * as store from '../lib/store.mjs'
@@ -44,4 +44,6 @@ else if (cmd === 'where' && id) console.log(lookup(process.argv.slice(3).join(' 
 else if (cmd === 'backup') { try { console.log('backup  ', JSON.stringify(await backup(store.file))) } catch (e) { await notify('the backup did not go', e.message); process.exit(1) } }
 else if (cmd === 'status' && id) { loadBeat(id); console.log(store.counts(id)); for (const s of store.sources(id)) console.log(`${s.fails ? 'FAIL' : s.last_ok ? 'ok  ' : 'new '} ${s.kind.padEnd(12)} ${s.name.padEnd(34)} ${s.last_count ?? '-'} listed${s.last_error ? '  last error: ' + s.last_error : ''}`) }
 else if (cmd === 'export' && id && ['items', 'facts', 'issues'].includes(what)) { loadBeat(id); for (const r of store[what](id, { limit: 100000 })) console.log(JSON.stringify(r)) }
-else console.log('usage: inhale run|loop|status <beat> | inhale export <beat> items|facts|issues | inhale serve | inhale beats')
+// everything held about each item (its words, what the source gave, the pages it links to with their text, its facts), for moving a beat to another program; the last line is the sources with the place each had reached
+else if (cmd === 'export' && id && what === 'whole') { loadBeat(id); for (const r of store.items(id, { limit: 1000000 })) console.log(JSON.stringify(store.itemWhole(r.id, true))); console.log(JSON.stringify({ sources: store.sourcesDue(id, true).map((s) => ({ kind: s.kind, name: s.name, url: s.url, etag: s.etag, last_ok: s.last_ok })) })) }
+else console.log('usage: inhale run|loop|status <beat> | inhale export <beat> items|facts|issues|whole | inhale serve | inhale beats')
