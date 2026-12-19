@@ -87,3 +87,17 @@ model would have been worse than this one: its tags were the loosest part.
 Not decided: whether `works` belongs here or in the ontology project, which already resolves
 people and organisations and now reads from here. Simple who and what, written at digest, is
 this service's kind of work; joining them across sources is the other's.
+
+## Two more questions, as tests
+
+Anselm, later the same hour:
+
+> for example, who are 50 people i would invite to a futures modeling technical conference?
+> or who are 10 people or projects i would fund?
+
+Both ask for a ranked list of people and projects, with a reason each. From the hand reading
+the store yields about 45 named people and a dozen institutions, and for most of them one or
+two posts. So these are the cases the `works` pass (step 3) has to serve: a person or project
+as a row, with what they built, its kind and reach, how many posts stand behind it, and
+whether they posted it themselves. Ranking beyond that count is a judgement the asker's model
+makes; the service's part is to hand over the rows and the evidence.
