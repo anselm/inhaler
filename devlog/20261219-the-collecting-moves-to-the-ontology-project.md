@@ -52,3 +52,22 @@ are not part of today.
 and the browser in `lib/fetch.mjs` (pages that refuse a plain request; the test for a wall),
 and the rule in every pass that a row is never failed for a cause that is not its own.
 The name server and the place beats stay here: the ontology project places things its own way.
+
+## Later the same day: X is read there, and the world beat is stopped
+
+Anselm, on a list of next steps for ontology.monster: "we should put the x poller in ontology
+monster - not exposing the key" and "yes stop inhaler world beat".
+
+- ontology.monster reads the account itself now (`lib/inhale/x.mjs` there, a port of
+  `lib/sources/x.mjs` here), every six hours, from the mark this service had reached
+  (`since:2133588742200021300`). Its first round brought 56 posts. The key went from
+  `~/.config/inhaler/x` on canada1 into that VM's private settings by hand and is in neither
+  repository.
+- So that no post is paid for twice, the `worldsim` beat's X source carries `"stopped"` in
+  `beats/worldsim.json`, and the fetch pass leaves a stopped source alone. The beat's posts and
+  pages stay in the local database on canada1 as they were.
+- On this service's VM, `INHALE_SKIP_BEATS=worldsim,world` and the loop and the API were
+  restarted. The `world` beat's rows are still in the database; nothing fetches for it.
+  The code on the VM is unchanged (no deploy).
+
+What still runs here: Sausalito, Cortes Island and Salt Spring Island, as before.

@@ -52,6 +52,7 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   fetches, digests and locates every fifteen minutes and reads the issues again once a day.
   To read on canada1 against a copy: fetch `inhaler/inhale-latest.db.gz` from the bucket, or run a beat locally.
 - Nightly backup to Cloudflare R2, bucket `esimv1`, prefix `inhaler/` (the credential is esimv1's, `~/.config/cf/r2`).
+- X is read by ontology.monster now (19 December 2026), from the mark this service reached. The `worldsim` beat's X source carries `"stopped"` in the beat file and the fetch pass never asks a stopped source; do not remove that, a post read here would be paid for twice. The key stays in `~/.config/inhaler/x` on canada1 and is also in the ontology VM's private settings. On this service's VM `INHALE_SKIP_BEATS=worldsim,world`: the `world` beat is stopped too (Anselm: "yes stop inhaler world beat"), since nothing read it.
 - To be made obsolete (Anselm, 2026-12-19: "Conceptually deprecate the inhaler - but don't stop the service for now"): ontology.monster (`anselm/ontology-scraper`)
   takes on the collecting and is where questions are asked; this service keeps running for the Sausalito page and gets no new work
   (`devlog/20261219-the-collecting-moves-to-the-ontology-project.md`). ontology.monster read the `world` beat for one day (18 December) and no longer does;

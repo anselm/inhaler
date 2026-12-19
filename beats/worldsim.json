@@ -6,7 +6,7 @@
   "topics": ["ecosystems", "biodiversity", "oceans", "freshwater", "forests", "soil and land use", "agriculture and food", "climate", "hazards", "pollution", "conservation", "energy", "cities", "economics", "governance", "gis", "mapping", "remote sensing", "geospatial data", "simulation", "agent models", "earth system models", "digital twins", "machine learning", "3d graphics", "tools and code"],
   "sources": [
     {
-      "kind": "x",
+      "kind": "x", "stopped": "read by ontology.monster since 19 December 2026 (its own source x-anselm, from the mark this one reached); X charges for every post read, so it is read in one place only",
       "name": "X: what Anselm posts and reposts",
       "url": "anselm",
       "user_id": "812567",
