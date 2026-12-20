@@ -97,3 +97,17 @@ country and ask OpenStreetMap for local names (the town's list was carried as a 
 Island and Salt Spring are still read here and by nobody.
 
 This service now has no reader. It keeps running because Anselm said not to stop it.
+
+## The islands go too
+
+Later the same evening (20 December UTC) Anselm asked that Cortes, Salt Spring and the Salt Spring ontology page stop
+collecting for themselves and read ontology.monster, "the sole aggregator in our fleet". The Cortes and Salt Spring
+beats here were the plan for exactly that, made on 22 November, and no page ever read them. They were used once, as the
+source of the import: 418 facts and 13 issues for Salt Spring, 119 and 9 for Cortes, and the place names the locate
+pass had gathered (2,493 and 285), all copied into ontology.monster with `bin/import-place.mjs` there. The islands'
+sightings, photographs and landmarks came from the island pages' own stores, not from here.
+
+So this service now holds nothing for any place that ontology.monster does not also hold, and nothing reads it. It is
+still running: the three place beats fetch and digest every fifteen minutes within the daily budget of 300 model calls.
+Stopping it, or stopping the three beats with `INHALE_SKIP_BEATS`, is his call. The account is in
+`anselm/ontology-scraper`, `devlog/20261219-the-islands-read-from-here.md`.

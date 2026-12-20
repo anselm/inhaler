@@ -58,6 +58,11 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   ontology.monster"); the beat's eight sources are read there and its 392 facts and 10 issues were copied across
   (`bin/import-place.mjs` in `anselm/ontology-scraper`). The service still runs, on his word not to stop it; stopping it
   is his call and would lose nothing that is not also there or in the nightly backup.
+- Everything this service held for a place is in ontology.monster since 20 December 2026 UTC (Anselm, 19 December:
+  "make ontology.monster the sole aggregator in our fleet"). Sausalito, Salt Spring and Cortes are places there; their
+  facts and issues were copied with their ids (392, 418 and 119 facts), and the island pages and ssontology.exe.xyz read
+  it directly and collect nothing themselves. Nothing was ever built that reads the Cortes or Salt Spring beats here.
+  The service still runs on his word not to stop it; stopping it is his call.
 - To be made obsolete (Anselm, 2026-12-19: "Conceptually deprecate the inhaler - but don't stop the service for now"): ontology.monster (`anselm/ontology-scraper`)
   takes on the collecting and is where questions are asked; this service keeps running for the Sausalito page and gets no new work
   (`devlog/20261219-the-collecting-moves-to-the-ontology-project.md`). ontology.monster read the `world` beat for one day (18 December) and no longer does;
