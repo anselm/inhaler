@@ -71,3 +71,29 @@ monster - not exposing the key" and "yes stop inhaler world beat".
   The code on the VM is unchanged (no deploy).
 
 What still runs here: Sausalito, Cortes Island and Salt Spring Island, as before.
+
+## The last reader leaves (19 December, evening; 20 December UTC)
+
+Anselm asked who still relies on inhaler.exe.xyz. The VM's access log was empty and a search of
+the projects on canada1 found one reader: the Sausalito Model's page, which asked for the
+Sausalito beat's issues and facts. He said: "lets switch sausalito to rely on ontology.monster",
+and "i wouldn't worry about verifying sausalito too much - just a basic sanity check".
+
+Done the same evening, in three repositories:
+
+- `anselm/ontology-scraper` got places (`lib/places/`): the beat's eight sources, this
+  service's reading of an item for facts (the prompt and the checks of `lib/passes/digest.mjs`),
+  its matching of named places (`lib/passes/locate.mjs`, against the 571 names this service
+  held for the town, exported from the VM's store), and its daily reading of issues
+  (`lib/passes/issues.mjs`). Three requests in its public API serve them.
+- This service's 392 facts and 10 issues for Sausalito were copied there with their ids, read
+  from `/beats/sausalito/facts` and `/issues`. Nothing here was changed or stopped.
+- `anselm/esimv1-sausalito-model`: the page asks ontology.monster. Deployed and looked at: 22
+  marks on the ground, 10 issues, no errors.
+
+What this service did that the other does not: mark a weather alert gone when it ends, place
+items as well as facts, write headlines for facts that came without one, load GeoNames by
+country and ask OpenStreetMap for local names (the town's list was carried as a file). Cortes
+Island and Salt Spring are still read here and by nobody.
+
+This service now has no reader. It keeps running because Anselm said not to stop it.
