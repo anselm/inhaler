@@ -111,3 +111,20 @@ So this service now holds nothing for any place that ontology.monster does not a
 still running: the three place beats fetch and digest every fifteen minutes within the daily budget of 300 model calls.
 Stopping it, or stopping the three beats with `INHALE_SKIP_BEATS`, is his call. The account is in
 `anselm/ontology-scraper`, `devlog/20261219-the-islands-read-from-here.md`.
+
+## The loop is stopped (20 December, evening)
+
+Anselm, 20 December: "I see the inhaler complaining . Hmm nothing is using it anymore", then "Let's stop it".
+
+The complaint was a notice to his phone at 02:05 UTC on 21 December: "a source keeps failing (sausalito): X: NWS Bay
+Area: HTTP 500". It was this service's own reading of that account through FixTweet, which fails on and off.
+ontology.monster had read the same account at 02:03 UTC (20 posts, 1 new, 2 facts). The service had been fetching the
+three place beats every fifteen minutes, finding nothing new, and sending a notice whenever a source failed three
+times in a row (18 and 19 December too).
+
+Done on the VM at 02:17 UTC: `sudo systemctl disable --now inhaler-loop`. Left as they were: `inhaler-api` (status page
+and read API, answering), `inhaler-backup.timer`, the database (378 MB, last written 00:50 UTC), the settings. The
+deploy script no longer enables or restarts the loop, so a deploy does not start it by accident.
+
+To start it again: `sudo systemctl enable --now inhaler-loop` on the VM. The VM itself still exists and is his to
+remove; the nightly backup in R2 (`inhaler/`) holds the database.

@@ -53,6 +53,10 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   To read on canada1 against a copy: fetch `inhaler/inhale-latest.db.gz` from the bucket, or run a beat locally.
 - Nightly backup to Cloudflare R2, bucket `esimv1`, prefix `inhaler/` (the credential is esimv1's, `~/.config/cf/r2`).
 - X is read by ontology.monster now (19 December 2026), from the mark this service reached. The `worldsim` beat's X source carries `"stopped"` in the beat file and the fetch pass never asks a stopped source; do not remove that, a post read here would be paid for twice. The key stays in `~/.config/inhaler/x` on canada1 and is also in the ontology VM's private settings. On this service's VM `INHALE_SKIP_BEATS=worldsim,world`: the `world` beat is stopped too (Anselm: "yes stop inhaler world beat"), since nothing read it.
+- The fetch loop is stopped since 20 December 2026, 6:17 pm Pacific (21 December 02:17 UTC), on Anselm's word ("Let's stop it"), after it
+  sent his phone a notice about an X account that ontology.monster had read two minutes earlier. `inhaler-loop` is stopped and
+  disabled; `inhaler-api` (the status page and read API) and the nightly backup still run, and the database is as the loop
+  left it. `deploy/deploy.sh` no longer enables or restarts the loop. To start it: `sudo systemctl enable --now inhaler-loop`.
 - Nothing reads this service since 19 December 2026 (20 December UTC). Its last reader, the Sausalito Model's page, reads
   ontology.monster's `/api/v1/places/sausalito/facts` and `/issues` (Anselm: "lets switch sausalito to rely on
   ontology.monster"); the beat's eight sources are read there and its 392 facts and 10 issues were copied across

@@ -37,5 +37,6 @@ Persistent=true
 [Install]
 WantedBy=timers.target
 UNIT
-sudo systemctl daemon-reload && sudo systemctl enable -q inhaler-loop inhaler-api inhaler-backup.timer && sudo systemctl restart inhaler-loop inhaler-api && sudo systemctl start inhaler-backup.timer && sleep 2 && systemctl is-active inhaler-loop inhaler-api inhaler-backup.timer | tr "\n" " "'
+sudo systemctl daemon-reload && sudo systemctl enable -q inhaler-api inhaler-backup.timer && sudo systemctl restart inhaler-api && sudo systemctl start inhaler-backup.timer && sleep 2 && systemctl is-active inhaler-loop inhaler-api inhaler-backup.timer | tr "\n" " "'
+echo; echo "the fetch loop is left as it was: Anselm stopped it on 20 December 2026 (sudo systemctl enable --now inhaler-loop starts it again)"
 echo; echo "https://$VM.exe.xyz/"
