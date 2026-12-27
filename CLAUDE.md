@@ -57,6 +57,12 @@ Before that it was built from inside the esimv1 room. Push is not a deploy here
   sent his phone a notice about an X account that ontology.monster had read two minutes earlier. `inhaler-loop` is stopped and
   disabled; `inhaler-api` (the status page and read API) and the nightly backup still run, and the database is as the loop
   left it. `deploy/deploy.sh` no longer enables or restarts the loop. To start it: `sudo systemctl enable --now inhaler-loop`.
+- The whole service is stopped since 27 December 2026, about 20:10 UTC (Anselm: "we may as well even stop the old inhaler
+  itself, even delete it from the exe.dev"): `inhaler-api` and `inhaler-backup.timer` are stopped and disabled as the loop
+  was, and the address answers 503. The VM, its database and code are still there; deleting the VM waits for his plain yes.
+  The last backup (27 December, checked against the live database table by table) is in the bucket; the VM's settings are
+  copied to `~/.config/inhaler/vm-env` on canada1. To start: `sudo systemctl enable --now inhaler-api inhaler-backup.timer`
+  (`devlog/20261227-the-service-is-stopped.md`). Lines below that say it "still runs" are from before this.
 - Nothing reads this service since 19 December 2026 (20 December UTC). Its last reader, the Sausalito Model's page, reads
   ontology.monster's `/api/v1/places/sausalito/facts` and `/issues` (Anselm: "lets switch sausalito to rely on
   ontology.monster"); the beat's eight sources are read there and its 392 facts and 10 issues were copied across
