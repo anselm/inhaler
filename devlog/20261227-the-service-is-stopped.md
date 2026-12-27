@@ -24,8 +24,9 @@ the code are still on the VM. ontology.monster, the Sausalito page, the two isla
 answered 200 afterwards.
 
 To start it again on the same VM: `sudo systemctl enable --now inhaler-api inhaler-backup.timer` (and
-`inhaler-loop` for the fetching). To bring it back on a new VM: `deploy/provision.sh`, the settings from
-`~/.config/inhaler/vm-env`, and the database from the bucket.
+`inhaler-loop` for the fetching). To bring it back on a new VM: `deploy/deploy.sh` (it installs node and the
+units, and starts the API and the backup timer again, so do not run it against this VM unless that is wanted), then the
+settings from `~/.config/inhaler/vm-env` and the database from the bucket.
 
 ## Not done
 
